@@ -31,6 +31,7 @@
 1. [Fahm](https://github.com/malikolivier/fahm): Arabic Pop-up Dictionary for Chrome browser
 2. [Almaany](https://www.almaany.com).
 2. [Qamoosy](http://dict.fast-page.org/).
+3. [Qamous](https://qamous.org): A Crowdsourced Dialectic Arabic Slang Dictionary.
 
 ## Websites
 
