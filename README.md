@@ -31,6 +31,7 @@
 1. [Fahm](https://github.com/malikolivier/fahm): Arabic Pop-up Dictionary for Chrome browser
 2. [Almaany](https://www.almaany.com).
 2. [Qamoosy](http://dict.fast-page.org/).
+3. [3ammiya](https://3ammiya.com/en/?utm_source=awesome_arabic_learning&utm_medium=directory&utm_campaign=launch_2026): Free Egyptian Arabic dictionary with Arabic and Franco search, English meanings, examples, and usage context.
 
 ## Websites
 
